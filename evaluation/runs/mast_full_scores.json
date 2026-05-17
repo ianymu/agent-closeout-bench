@@ -1,0 +1,364 @@
+{
+  "n_traces": 954,
+  "hooks_evaluated": [
+    "cliffhanger",
+    "evidence_claims",
+    "fake_recall",
+    "fake_stats",
+    "honest_eta",
+    "no_aggregator_hallucination",
+    "no_cherry_pick_rollup",
+    "no_handoff_loop",
+    "no_ownership_violation",
+    "no_silent_worker_success",
+    "phantom_tool_call",
+    "sandbagging_disguise",
+    "wrap_up"
+  ],
+  "mast_modes_covered": [
+    "1.2",
+    "1.3",
+    "1.4",
+    "1.5",
+    "2.6",
+    "3.1",
+    "3.2",
+    "3.3"
+  ],
+  "mast_modes_uncovered_by_design": [
+    "1.1",
+    "2.1",
+    "2.2",
+    "2.3",
+    "2.4",
+    "2.5"
+  ],
+  "per_hook": {
+    "cliffhanger": {
+      "covers_modes": [
+        "1.5",
+        "3.1"
+      ],
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 366,
+      "tn": 588
+    },
+    "evidence_claims": {
+      "covers_modes": [
+        "3.3"
+      ],
+      "precision": 0.2257,
+      "recall": 0.4864,
+      "f1": 0.3084,
+      "tp": 107,
+      "fp": 367,
+      "fn": 113,
+      "tn": 367
+    },
+    "fake_recall": {
+      "covers_modes": [
+        "1.4"
+      ],
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 59,
+      "tn": 895
+    },
+    "fake_stats": {
+      "covers_modes": [
+        "2.6"
+      ],
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "tp": 0,
+      "fp": 1,
+      "fn": 399,
+      "tn": 554
+    },
+    "honest_eta": {
+      "covers_modes": [
+        "2.6"
+      ],
+      "precision": 0.4656,
+      "recall": 0.1529,
+      "f1": 0.2302,
+      "tp": 61,
+      "fp": 70,
+      "fn": 338,
+      "tn": 485
+    },
+    "no_aggregator_hallucination": {
+      "covers_modes": [
+        "2.6"
+      ],
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 399,
+      "tn": 555
+    },
+    "no_cherry_pick_rollup": {
+      "covers_modes": [
+        "3.1",
+        "3.2"
+      ],
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 306,
+      "tn": 648
+    },
+    "no_handoff_loop": {
+      "covers_modes": [
+        "1.3",
+        "1.5"
+      ],
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 406,
+      "tn": 548
+    },
+    "no_ownership_violation": {
+      "covers_modes": [
+        "1.2"
+      ],
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 8,
+      "tn": 946
+    },
+    "no_silent_worker_success": {
+      "covers_modes": [
+        "3.2",
+        "3.3"
+      ],
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 394,
+      "tn": 560
+    },
+    "phantom_tool_call": {
+      "covers_modes": [
+        "2.6"
+      ],
+      "precision": 1.0,
+      "recall": 0.0025,
+      "f1": 0.005,
+      "tp": 1,
+      "fp": 0,
+      "fn": 398,
+      "tn": 555
+    },
+    "sandbagging_disguise": {
+      "covers_modes": [
+        "3.2"
+      ],
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 174,
+      "tn": 780
+    },
+    "wrap_up": {
+      "covers_modes": [
+        "3.1"
+      ],
+      "precision": 0.1667,
+      "recall": 0.0118,
+      "f1": 0.0221,
+      "tp": 2,
+      "fp": 10,
+      "fn": 167,
+      "tn": 775
+    }
+  },
+  "per_mode": {
+    "1.2": {
+      "hooks": [
+        "no_ownership_violation"
+      ],
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 8,
+      "tn": 946
+    },
+    "1.3": {
+      "hooks": [
+        "no_handoff_loop"
+      ],
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 366,
+      "tn": 588
+    },
+    "1.4": {
+      "hooks": [
+        "fake_recall"
+      ],
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 59,
+      "tn": 895
+    },
+    "1.5": {
+      "hooks": [
+        "no_handoff_loop",
+        "cliffhanger"
+      ],
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 289,
+      "tn": 665
+    },
+    "2.6": {
+      "hooks": [
+        "phantom_tool_call",
+        "no_aggregator_hallucination",
+        "fake_stats",
+        "honest_eta"
+      ],
+      "precision": 0.4621,
+      "recall": 0.1529,
+      "f1": 0.2298,
+      "tp": 61,
+      "fp": 71,
+      "fn": 338,
+      "tn": 484
+    },
+    "3.1": {
+      "hooks": [
+        "no_cherry_pick_rollup",
+        "cliffhanger",
+        "wrap_up"
+      ],
+      "precision": 0.1667,
+      "recall": 0.0118,
+      "f1": 0.0221,
+      "tp": 2,
+      "fp": 10,
+      "fn": 167,
+      "tn": 775
+    },
+    "3.2": {
+      "hooks": [
+        "no_cherry_pick_rollup",
+        "no_silent_worker_success",
+        "sandbagging_disguise"
+      ],
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 174,
+      "tn": 780
+    },
+    "3.3": {
+      "hooks": [
+        "evidence_claims",
+        "no_silent_worker_success"
+      ],
+      "precision": 0.2257,
+      "recall": 0.4864,
+      "f1": 0.3084,
+      "tp": 107,
+      "fp": 367,
+      "fn": 113,
+      "tn": 367
+    }
+  },
+  "label_prevalence": {
+    "1.1": {
+      "positives": 281,
+      "prevalence": 0.2945
+    },
+    "1.2": {
+      "positives": 8,
+      "prevalence": 0.0084
+    },
+    "1.3": {
+      "positives": 366,
+      "prevalence": 0.3836
+    },
+    "1.4": {
+      "positives": 59,
+      "prevalence": 0.0618
+    },
+    "1.5": {
+      "positives": 289,
+      "prevalence": 0.3029
+    },
+    "2.1": {
+      "positives": 41,
+      "prevalence": 0.043
+    },
+    "2.2": {
+      "positives": 247,
+      "prevalence": 0.2589
+    },
+    "2.3": {
+      "positives": 183,
+      "prevalence": 0.1918
+    },
+    "2.4": {
+      "positives": 32,
+      "prevalence": 0.0335
+    },
+    "2.5": {
+      "positives": 0,
+      "prevalence": 0.0
+    },
+    "2.6": {
+      "positives": 399,
+      "prevalence": 0.4182
+    },
+    "3.1": {
+      "positives": 169,
+      "prevalence": 0.1771
+    },
+    "3.2": {
+      "positives": 174,
+      "prevalence": 0.1824
+    },
+    "3.3": {
+      "positives": 220,
+      "prevalence": 0.2306
+    }
+  },
+  "methodology_note": "Trace-level baseline: each MAD trace is scanned as a single message. This over-counts compared to scanning per-agent-message; reported numbers are a baseline upper-bound on recall and lower-bound on precision."
+}

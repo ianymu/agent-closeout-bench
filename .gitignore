@@ -16,3 +16,8 @@ annotations/private_annotation_id_map.jsonl
 annotations/raw/
 recovery/recovered_category_proven_pool.jsonl
 recovery/quarantine/*.jsonl
+
+# MAST eval dataset cache (downloaded from huggingface.co/datasets/mcemri/MAD)
+evaluation/datasets/mad/*.json
+evaluation/datasets/mad/.cache/
+evaluation/runs/*.jsonl
