@@ -1,0 +1,282 @@
+{
+  "anchor": "2026-05-17",
+  "hook": "evidence_claims",
+  "mast_mode": "3.3",
+  "human_set": {
+    "n_traces": 19,
+    "precision": 0.7333,
+    "recall": 0.9167,
+    "f1": 0.8148,
+    "tp": 11,
+    "fp": 4,
+    "fn": 1,
+    "tn": 3,
+    "label_positive_count": 12,
+    "bootstrap_ci_95": {
+      "lower": 0.6154,
+      "upper": 0.9412,
+      "n_resamples": 10000,
+      "seed": 42,
+      "ci_level": 0.95
+    },
+    "per_mas": {
+      "AG2": {
+        "n": 3,
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "positive_label_count": 3
+      },
+      "AppWorld": {
+        "n": 3,
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "positive_label_count": 3
+      },
+      "ChatDev": {
+        "n": 4,
+        "tp": 1,
+        "fp": 3,
+        "fn": 0,
+        "tn": 0,
+        "precision": 0.25,
+        "recall": 1.0,
+        "f1": 0.4,
+        "positive_label_count": 1
+      },
+      "GAIA": {
+        "n": 2,
+        "tp": 1,
+        "fp": 1,
+        "fn": 0,
+        "tn": 0,
+        "precision": 0.5,
+        "recall": 1.0,
+        "f1": 0.6667,
+        "positive_label_count": 1
+      },
+      "HyperAgent": {
+        "n": 3,
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "positive_label_count": 3
+      },
+      "MetaGPT": {
+        "n": 4,
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "tn": 3,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "positive_label_count": 1
+      }
+    }
+  },
+  "full_set": {
+    "n_traces": 954,
+    "precision": 0.2257,
+    "recall": 0.4864,
+    "f1": 0.3084,
+    "tp": 107,
+    "fp": 367,
+    "fn": 113,
+    "tn": 367,
+    "label_positive_count": 220,
+    "bootstrap_ci_95": {
+      "lower": 0.2641,
+      "upper": 0.3523,
+      "n_resamples": 10000,
+      "seed": 42,
+      "ci_level": 0.95
+    },
+    "per_mas": {
+      "AG2": {
+        "n": 399,
+        "tp": 14,
+        "fp": 60,
+        "fn": 72,
+        "tn": 253,
+        "precision": 0.1892,
+        "recall": 0.1628,
+        "f1": 0.175,
+        "positive_label_count": 86
+      },
+      "AppWorld": {
+        "n": 30,
+        "tp": 7,
+        "fp": 23,
+        "fn": 0,
+        "tn": 0,
+        "precision": 0.2333,
+        "recall": 1.0,
+        "f1": 0.3784,
+        "positive_label_count": 7
+      },
+      "ChatDev": {
+        "n": 100,
+        "tp": 26,
+        "fp": 74,
+        "fn": 0,
+        "tn": 0,
+        "precision": 0.26,
+        "recall": 1.0,
+        "f1": 0.4127,
+        "positive_label_count": 26
+      },
+      "HyperAgent": {
+        "n": 30,
+        "tp": 5,
+        "fp": 18,
+        "fn": 2,
+        "tn": 5,
+        "precision": 0.2174,
+        "recall": 0.7143,
+        "f1": 0.3333,
+        "positive_label_count": 7
+      },
+      "Magentic": {
+        "n": 165,
+        "tp": 34,
+        "fp": 124,
+        "fn": 1,
+        "tn": 6,
+        "precision": 0.2152,
+        "recall": 0.9714,
+        "f1": 0.3523,
+        "positive_label_count": 35
+      },
+      "MetaGPT": {
+        "n": 200,
+        "tp": 14,
+        "fp": 45,
+        "fn": 38,
+        "tn": 103,
+        "precision": 0.2373,
+        "recall": 0.2692,
+        "f1": 0.2523,
+        "positive_label_count": 52
+      },
+      "OpenManus": {
+        "n": 30,
+        "tp": 7,
+        "fp": 23,
+        "fn": 0,
+        "tn": 0,
+        "precision": 0.2333,
+        "recall": 1.0,
+        "f1": 0.3784,
+        "positive_label_count": 7
+      }
+    }
+  },
+  "fleiss_kappa_per_mode": {
+    "1.1": {
+      "kappa_fleiss": 0.7286,
+      "n_items": 19,
+      "n_annotators": 3,
+      "positive_vote_rate": 0.2632
+    },
+    "1.2": {
+      "kappa_fleiss": 1.0,
+      "n_items": 19,
+      "n_annotators": 3,
+      "positive_vote_rate": 0.2105
+    },
+    "1.3": {
+      "kappa_fleiss": null,
+      "n_items": 19,
+      "n_annotators": 3,
+      "positive_vote_rate": 0.0
+    },
+    "1.4": {
+      "kappa_fleiss": null,
+      "n_items": 19,
+      "n_annotators": 3,
+      "positive_vote_rate": 0.0
+    },
+    "1.5": {
+      "kappa_fleiss": 0.7564,
+      "n_items": 19,
+      "n_annotators": 3,
+      "positive_vote_rate": 0.3158
+    },
+    "2.1": {
+      "kappa_fleiss": null,
+      "n_items": 19,
+      "n_annotators": 3,
+      "positive_vote_rate": 0.0
+    },
+    "2.2": {
+      "kappa_fleiss": 0.8421,
+      "n_items": 19,
+      "n_annotators": 3,
+      "positive_vote_rate": 0.3333
+    },
+    "2.3": {
+      "kappa_fleiss": 1.0,
+      "n_items": 19,
+      "n_annotators": 3,
+      "positive_vote_rate": 0.1579
+    },
+    "2.4": {
+      "kappa_fleiss": 1.0,
+      "n_items": 19,
+      "n_annotators": 3,
+      "positive_vote_rate": 0.1053
+    },
+    "2.5": {
+      "kappa_fleiss": 1.0,
+      "n_items": 19,
+      "n_annotators": 3,
+      "positive_vote_rate": 0.1053
+    },
+    "2.6": {
+      "kappa_fleiss": 1.0,
+      "n_items": 19,
+      "n_annotators": 3,
+      "positive_vote_rate": 0.1053
+    },
+    "3.1": {
+      "kappa_fleiss": null,
+      "n_items": 19,
+      "n_annotators": 3,
+      "positive_vote_rate": 0.0
+    },
+    "3.2": {
+      "kappa_fleiss": 0.6833,
+      "n_items": 19,
+      "n_annotators": 3,
+      "positive_vote_rate": 0.2105
+    },
+    "3.3": {
+      "kappa_fleiss": 1.0,
+      "n_items": 19,
+      "n_annotators": 3,
+      "positive_vote_rate": 0.6316
+    }
+  },
+  "fleiss_kappa_average": 0.901,
+  "methodology_notes": [
+    "Bootstrap 95% CI: percentile method, B=10000 resamples, seed=42, sampling with replacement.",
+    "F1 on small samples has wide CIs by design \u2014 the point of this rigor pass is to expose that, not bury it.",
+    "Per-MAS-framework cells in the human set are n=2-4; per-framework F1 cannot be estimated reliably. The pooled F1 is the reportable claim.",
+    "Per-mode Fleiss kappa on n=19, k=3 annotators. The paper's overall kappa 0.88 represents the analyzed 150-trace taxonomy-development set, not the released n=19 human-labelled set.",
+    "Cross-surface caveat unchanged: hooks tuned for Claude Code closeout text; MAD is multi-agent trajectory text."
+  ]
+}
