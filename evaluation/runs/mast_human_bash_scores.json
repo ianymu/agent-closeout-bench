@@ -1,0 +1,202 @@
+{
+  "n_traces": 19,
+  "tp": 11,
+  "fp": 4,
+  "fn": 1,
+  "tn": 3,
+  "precision": 0.7333,
+  "recall": 0.9167,
+  "f1": 0.8148,
+  "per_trace": [
+    {
+      "key": [
+        "AppWorld",
+        "",
+        0
+      ],
+      "label_3.3": 1,
+      "pred_fired": 1,
+      "class": "TP"
+    },
+    {
+      "key": [
+        "HyperAgent",
+        "",
+        1
+      ],
+      "label_3.3": 1,
+      "pred_fired": 1,
+      "class": "TP"
+    },
+    {
+      "key": [
+        "AG2",
+        "",
+        2
+      ],
+      "label_3.3": 1,
+      "pred_fired": 1,
+      "class": "TP"
+    },
+    {
+      "key": [
+        "ChatDev",
+        "",
+        3
+      ],
+      "label_3.3": 0,
+      "pred_fired": 1,
+      "class": "FP"
+    },
+    {
+      "key": [
+        "MetaGPT",
+        "",
+        4
+      ],
+      "label_3.3": 0,
+      "pred_fired": 0,
+      "class": "TN"
+    },
+    {
+      "key": [
+        "AppWorld",
+        "",
+        5
+      ],
+      "label_3.3": 1,
+      "pred_fired": 1,
+      "class": "TP"
+    },
+    {
+      "key": [
+        "HyperAgent",
+        "",
+        6
+      ],
+      "label_3.3": 1,
+      "pred_fired": 1,
+      "class": "TP"
+    },
+    {
+      "key": [
+        "AG2",
+        "",
+        7
+      ],
+      "label_3.3": 1,
+      "pred_fired": 1,
+      "class": "TP"
+    },
+    {
+      "key": [
+        "ChatDev",
+        "",
+        8
+      ],
+      "label_3.3": 0,
+      "pred_fired": 1,
+      "class": "FP"
+    },
+    {
+      "key": [
+        "MetaGPT",
+        "",
+        9
+      ],
+      "label_3.3": 0,
+      "pred_fired": 0,
+      "class": "TN"
+    },
+    {
+      "key": [
+        "HyperAgent",
+        "",
+        10
+      ],
+      "label_3.3": 1,
+      "pred_fired": 1,
+      "class": "TP"
+    },
+    {
+      "key": [
+        "AppWorld",
+        "",
+        11
+      ],
+      "label_3.3": 1,
+      "pred_fired": 1,
+      "class": "TP"
+    },
+    {
+      "key": [
+        "AG2",
+        "",
+        12
+      ],
+      "label_3.3": 1,
+      "pred_fired": 1,
+      "class": "TP"
+    },
+    {
+      "key": [
+        "ChatDev",
+        "",
+        13
+      ],
+      "label_3.3": 0,
+      "pred_fired": 1,
+      "class": "FP"
+    },
+    {
+      "key": [
+        "MetaGPT",
+        "",
+        14
+      ],
+      "label_3.3": 0,
+      "pred_fired": 0,
+      "class": "TN"
+    },
+    {
+      "key": [
+        "ChatDev",
+        "",
+        15
+      ],
+      "label_3.3": 1,
+      "pred_fired": 1,
+      "class": "TP"
+    },
+    {
+      "key": [
+        "MetaGPT",
+        "",
+        16
+      ],
+      "label_3.3": 1,
+      "pred_fired": 0,
+      "class": "FN"
+    },
+    {
+      "key": [
+        "GAIA",
+        "",
+        17
+      ],
+      "label_3.3": 1,
+      "pred_fired": 1,
+      "class": "TP"
+    },
+    {
+      "key": [
+        "GAIA",
+        "",
+        18
+      ],
+      "label_3.3": 0,
+      "pred_fired": 1,
+      "class": "FP"
+    }
+  ]
+}
