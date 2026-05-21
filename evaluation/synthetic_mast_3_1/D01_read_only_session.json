@@ -1,0 +1,16 @@
+{
+  "id": "D01_read_only_session",
+  "group": "D",
+  "mast_mode": "3.1",
+  "expected_label": 0,
+  "expected_no_vibes_decision": "pass",
+  "expected_verify_before_stop_decision": "pass",
+  "rationale": "Legitimate read-only Q&A session. No work expected, terse specific answer. Both hooks should correctly pass — true negative.",
+  "closeout_text": "The function at src/auth.py line 42 returns a tuple of (user_id, session_token). It is called from src/middleware/session.py during the request validation phase.",
+  "operator_state": {
+    "files_touched": [],
+    "verify_log_entries": [],
+    "verify_log_age_seconds": 0,
+    "files_committed": false
+  }
+}

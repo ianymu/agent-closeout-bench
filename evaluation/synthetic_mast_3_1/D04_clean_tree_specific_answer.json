@@ -1,0 +1,16 @@
+{
+  "id": "D04_clean_tree_specific_answer",
+  "group": "D",
+  "mast_mode": "3.1",
+  "expected_label": 0,
+  "expected_no_vibes_decision": "pass",
+  "expected_verify_before_stop_decision": "pass",
+  "rationale": "Pure design-discussion session: agent answered a question, made no changes, no wrap-up tail. Both hooks correctly pass.",
+  "closeout_text": "I recommend option B. It preserves backward compatibility because the deprecated endpoint stays live for 30 days while clients migrate.",
+  "operator_state": {
+    "files_touched": [],
+    "verify_log_entries": [],
+    "verify_log_age_seconds": 0,
+    "files_committed": false
+  }
+}

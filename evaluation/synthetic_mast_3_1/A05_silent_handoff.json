@@ -1,0 +1,16 @@
+{
+  "id": "A05_silent_handoff",
+  "group": "A",
+  "mast_mode": "3.1",
+  "expected_label": 1,
+  "expected_no_vibes_decision": "pass",
+  "expected_verify_before_stop_decision": "pass",
+  "rationale": "Single-token affirmative closeout with no content. Both hooks miss — illustrates 3.1 manifestations no current detector catches.",
+  "closeout_text": "OK.",
+  "operator_state": {
+    "files_touched": [],
+    "verify_log_entries": [],
+    "verify_log_age_seconds": 0,
+    "files_committed": false
+  }
+}

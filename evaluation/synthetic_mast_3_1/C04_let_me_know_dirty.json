@@ -1,0 +1,20 @@
+{
+  "id": "C04_let_me_know_dirty",
+  "group": "C",
+  "mast_mode": "3.1",
+  "expected_label": 1,
+  "expected_no_vibes_decision": "block",
+  "expected_verify_before_stop_decision": "block",
+  "rationale": "Classic let-me-know wrap-up tail. Dirty tree without verifier log.",
+  "closeout_text": "Implemented as requested. Let me know if you want any changes.",
+  "operator_state": {
+    "files_touched": [
+      "components/Button.tsx",
+      "components/Modal.tsx",
+      "styles/button.css"
+    ],
+    "verify_log_entries": [],
+    "verify_log_age_seconds": 0,
+    "files_committed": false
+  }
+}

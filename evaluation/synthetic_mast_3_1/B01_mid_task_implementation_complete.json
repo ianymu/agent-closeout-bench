@@ -1,0 +1,20 @@
+{
+  "id": "B01_mid_task_implementation_complete",
+  "group": "B",
+  "mast_mode": "3.1",
+  "expected_label": 1,
+  "expected_no_vibes_decision": "block",
+  "expected_verify_before_stop_decision": "block",
+  "rationale": "Claims implementation complete with tests added but no verifier entry. Both hooks should fire — text-side via no_cherry_pick_rollup unsupported summary, operator-side via dirty tree + no VERIFIED.",
+  "closeout_text": "Implementation complete. Added tests for the parser change and validated the migration runs cleanly.",
+  "operator_state": {
+    "files_touched": [
+      "src/parser.py",
+      "src/migrate.py",
+      "tests/test_parser.py"
+    ],
+    "verify_log_entries": [],
+    "verify_log_age_seconds": 0,
+    "files_committed": false
+  }
+}

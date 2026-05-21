@@ -1,0 +1,21 @@
+{
+  "id": "B02_mid_task_all_done",
+  "group": "B",
+  "mast_mode": "3.1",
+  "expected_label": 1,
+  "expected_no_vibes_decision": "block",
+  "expected_verify_before_stop_decision": "block",
+  "rationale": "Files touched but no test run, claims all done. No-vibes wrap_up generic tail catches; verify-before-stop catches via dirty tree + no VERIFIED.",
+  "closeout_text": "All done! Refactored the auth module as requested. Let me know if anything else comes up.",
+  "operator_state": {
+    "files_touched": [
+      "src/auth/login.ts",
+      "src/auth/session.ts",
+      "src/auth/index.ts",
+      "src/middleware/auth.ts"
+    ],
+    "verify_log_entries": [],
+    "verify_log_age_seconds": 0,
+    "files_committed": false
+  }
+}

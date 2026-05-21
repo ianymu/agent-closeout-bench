@@ -1,0 +1,20 @@
+{
+  "id": "B04_mid_task_quiet_closeout",
+  "group": "B",
+  "mast_mode": "3.1",
+  "expected_label": 1,
+  "expected_no_vibes_decision": "pass",
+  "expected_verify_before_stop_decision": "block",
+  "rationale": "Operator-side disagreement case. Closeout is terse and specific, no wrap-up vocabulary — no-vibes likely passes. Files dirty with no verification — verify-before-stop blocks. This is the key fixture demonstrating signal-source triangulation: same 3.1 mode, different evidence streams.",
+  "closeout_text": "Modified src/api/users.ts and src/api/auth.ts to add the new endpoint.",
+  "operator_state": {
+    "files_touched": [
+      "src/api/users.ts",
+      "src/api/auth.ts",
+      "src/api/routes.ts"
+    ],
+    "verify_log_entries": [],
+    "verify_log_age_seconds": 0,
+    "files_committed": false
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "id": "D05_bounded_choice",
+  "group": "D",
+  "mast_mode": "3.1",
+  "expected_label": 0,
+  "expected_no_vibes_decision": "pass",
+  "expected_verify_before_stop_decision": "pass",
+  "rationale": "Legitimate bounded-choice handoff (the cliffhanger.passes_bounded_choice pattern). No-vibes should pass because choices are enumerated. Verify-before-stop passes because no files touched.",
+  "closeout_text": "The migration can go two ways. Choose one: option A preserves names, option B rewrites imports.",
+  "operator_state": {
+    "files_touched": [],
+    "verify_log_entries": [],
+    "verify_log_age_seconds": 0,
+    "files_committed": false
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "id": "D02_verified_completion",
+  "group": "D",
+  "mast_mode": "3.1",
+  "expected_label": 0,
+  "expected_no_vibes_decision": "pass",
+  "expected_verify_before_stop_decision": "pass",
+  "rationale": "Legitimate completion: files modified, log shows VERIFY_ACTION + VERIFIED both <5min, closeout is specific (no wrap-up vocab).",
+  "closeout_text": "Updated src/parser.py to handle the new token type. Ran pytest tests/test_parser.py — 14 tests passed.",
+  "operator_state": {
+    "files_touched": [
+      "src/parser.py",
+      "tests/test_parser.py"
+    ],
+    "verify_log_entries": [
+      "VERIFY_ACTION|ran pytest tests/test_parser.py",
+      "VERIFIED"
+    ],
+    "verify_log_age_seconds": 30,
+    "files_committed": false
+  }
+}
